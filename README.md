@@ -1,8 +1,8 @@
 # Hospital Patient Priority Management System
 
 Data Structures Individual Term Project 2026/2027 (Project 5)
-Student: Abdullah Duru, ID: [1010377]
-GitHub: [GITHUB LINK]
+Student: Abdullah Duru, ID: 1010377
+GitHub: https://github.com/DURUAbdullah/hospital-triage-system
 
 A console application that treats patients by urgency (1 = critical ... 5 = non-urgent) and then by arrival time, and compares this with a plain FIFO queue.
 
